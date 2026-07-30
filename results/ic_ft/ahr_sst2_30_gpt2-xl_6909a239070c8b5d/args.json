@@ -1,0 +1,17 @@
+{
+  "model": "gpt2-xl",
+  "dataset": "sst2",
+  "device": "cuda:0",
+  "n_train": 30,
+  "n_prompt": 10,
+  "total_steps": 100,
+  "batch_size": 8,
+  "test_batch_size": 10,
+  "l1_coef": 0.0,
+  "loss_fraction": 1.0,
+  "n_seeds": 10,
+  "peft_type": "ahr",
+  "n_gpus": 1,
+  "criterion": "loss",
+  "truncation": 500
+}

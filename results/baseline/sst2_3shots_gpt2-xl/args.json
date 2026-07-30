@@ -1,0 +1,10 @@
+{
+  "device": "cuda:0",
+  "n_few_shot": 3,
+  "n_test": null,
+  "model": "gpt2-xl",
+  "n_seeds": 10,
+  "test_batch_size": 25,
+  "dataset": "sst2",
+  "truncation": 500
+}

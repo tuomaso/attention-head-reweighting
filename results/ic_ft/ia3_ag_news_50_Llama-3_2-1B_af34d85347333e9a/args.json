@@ -1,0 +1,16 @@
+{
+  "model": "meta-llama/Llama-3.2-1B",
+  "dataset": "ag_news",
+  "device": "cuda:0",
+  "n_train": 50,
+  "n_prompt": 10,
+  "batch_size": 8,
+  "test_batch_size": 10,
+  "regularization": "l2",
+  "criterion": "loss",
+  "loss_fraction": 1.0,
+  "n_seeds": 10,
+  "peft_type": "ia3",
+  "n_gpus": 1,
+  "truncation": 500
+}

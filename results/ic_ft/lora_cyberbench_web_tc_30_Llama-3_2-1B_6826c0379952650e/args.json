@@ -1,0 +1,16 @@
+{
+  "model": "meta-llama/Llama-3.2-1B",
+  "dataset": "cyberbench_web_tc",
+  "device": "cuda:0",
+  "n_train": 30,
+  "n_prompt": 10,
+  "batch_size": 4,
+  "test_batch_size": 10,
+  "regularization": "l1",
+  "criterion": "loss",
+  "loss_fraction": 1.0,
+  "n_seeds": 10,
+  "peft_type": "lora",
+  "n_gpus": 1,
+  "truncation": 500
+}

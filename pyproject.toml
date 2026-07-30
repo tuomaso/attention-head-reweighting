@@ -1,0 +1,49 @@
+[project]
+name = "ahr"
+version = "1.0.0"
+description = "Attention Head Reweighting (AHR): a parameter-efficient finetuning method, shipped as a fork of the PEFT library"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = "==3.13.*"
+dependencies = [
+	"numpy>=2.3.3",
+	"packaging>=20.0",
+	"psutil",
+	"pyyaml",
+	"torch>=1.13.0",
+	"transformers",
+	"tqdm",
+	"safetensors",
+	"huggingface_hub>=0.25.0",
+	"scipy>=1.16.2",
+	"pandas>=2.0.0",
+	"matplotlib>=3.7.0",
+	"pytest>=8.4.2",
+	"bitsandbytes>=0.47.0",
+	"datasets>=4.0.0",
+	"accelerate>=1.10.1",
+	"ipykernel>=7.1.0",
+	"jupyter>=1.1.1",
+	"notebook>=7.6.1",
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu128", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+  { index = "pytorch-cu128", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["peft*"]

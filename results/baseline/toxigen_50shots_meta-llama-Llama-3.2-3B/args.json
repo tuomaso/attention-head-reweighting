@@ -1,0 +1,10 @@
+{
+  "device": "cuda:0",
+  "n_few_shot": 50,
+  "n_test": null,
+  "model": "meta-llama/Llama-3.2-3B",
+  "n_seeds": 10,
+  "test_batch_size": 2,
+  "dataset": "toxigen",
+  "truncation": 200
+}
